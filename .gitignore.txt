@@ -1,0 +1,37 @@
+# MATLAB backup and autosave files
+*.asv
+*.m~  
+*.bak
+
+# MATLAB code generation and cache folders
+codegen/
+slprj/
+sccprj/
+*_ert_rtw/
+*_sfun.mexw64
+mex*
+
+# Simulink cache / generated artifacts
+simulinkcache/
+*_sfprj/
+
+# Packaged apps and toolboxes
+*.mlappinstall
+*.mltbx
+
+# MATLAB Live Script checkpoints
+*.mlx.autosave
+
+# Large data files (optional)
+# *.mat
+# *.h5
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
