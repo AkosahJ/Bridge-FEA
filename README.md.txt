@@ -1,13 +1,11 @@
-This project uses MATLAB to perform a finite-element analysis (FEA) of a bridge structure, compute von Mises stresses, and compare them against the yield stresses of different structural steel grades.
+# Bridge FEA — von Mises Stress Analysis (MATLAB)
 
-Contents
+This project runs a MATLAB finite-element analysis (FEA) on a bridge geometry, computes von Mises stresses, and compares the peak stresses to yield strengths of multiple steel grades.
 
-MATLAB scripts for building the FE model, solving, and post-processing
+## Contents
+- MATLAB scripts: model import, mesh convergence, solve, postprocess
+- Stress and displacement visualizations
+- Steel-grade safety comparison (factor of safety applied)
 
-Von Mises stress calculation and visualization
-
-Yield stress comparison for multiple steel grades
-
-How to Use
-
-Open the main MATLAB script and run it to generate the FE solution and stress results. Modify material properties or steel grade yield values as needed to compare performance.
+## How to use
+Open the main script in MATLAB and run it. Provide an STL file when prompted. Modify steel grades or load settings in the script as needed.
